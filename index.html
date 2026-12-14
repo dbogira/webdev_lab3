@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 — Варіант 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Лабораторна робота №3 • Варіант 2</h1>
+
+        <section class="box">
+            <h2>1. Фрагменти зображення та зміна порядку</h2>
+            <div class="gallery-col" id="gallery">
+                <figure class="item">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='65'><rect width='320' height='65' fill='%231d3557'/><circle cx='60' cy='32' r='16' fill='%23f4d35e'/></svg>"
+                         alt="Фрагмент 1: небо та сонце" width="320" height="65">
+                    <figcaption>Фрагмент №1</figcaption>
+                </figure>
+
+                <figure class="item">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='65'><rect width='320' height='65' fill='%23457b9d'/><polygon points='40,65 140,10 240,65' fill='%232b2d42'/></svg>"
+                         alt="Фрагмент 2: гірські вершини" width="320" height="65">
+                    <figcaption>Фрагмент №2</figcaption>
+                </figure>
+
+                <figure class="item">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='65'><rect width='320' height='65' fill='%232a9d8f'/><polygon points='0,65 110,18 220,65' fill='%231b4332'/></svg>"
+                         alt="Фрагмент 3: лісовий схил" width="320" height="65">
+                    <figcaption>Фрагмент №3</figcaption>
+                </figure>
+
+                <figure class="item">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='65'><rect width='320' height='65' fill='%230077b6'/><rect x='0' y='35' width='320' height='30' fill='%23023e8a'/></svg>"
+                         alt="Фрагмент 4: річка в долині" width="320" height="65">
+                    <figcaption>Фрагмент №4</figcaption>
+                </figure>
+            </div>
+
+            <div class="btn-row">
+                <button type="button" id="btn-up">&uarr; Вище</button>
+                <button type="button" id="btn-down">&darr; Нижче</button>
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>2. Параметри зображень</h2>
+            <form id="param-form" class="form-grid">
+                <label>Ширина (px):
+                    <input type="number" id="in-w" min="150" max="500" value="320" required>
+                </label>
+
+                <label>Висота (px):
+                    <input type="number" id="in-h" min="35" max="150" value="65" required>
+                </label>
+
+                <label>Рамка (px):
+                    <input type="number" id="in-b" min="0" max="12" value="2" required>
+                </label>
+
+                <label>Позиція для alt (зверху):
+                    <select id="in-pos">
+                        <option value="0">1-ша зверху</option>
+                        <option value="1">2-га зверху</option>
+                        <option value="2">3-тя зверху</option>
+                        <option value="3">4-та зверху</option>
+                    </select>
+                </label>
+
+                <label class="full">Альтернативний текст (alt):
+                    <input type="text" id="in-alt" value="Фрагмент 1: небо та сонце" required>
+                </label>
+
+                <div class="btn-row full">
+                    <button type="submit">Застосувати</button>
+                    <button type="button" id="btn-reset" class="sec">Скинути</button>
+                </div>
+            </form>
+            <p id="msg" class="msg"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
